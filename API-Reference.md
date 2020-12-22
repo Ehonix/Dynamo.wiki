@@ -23,7 +23,7 @@ Creates an animation with properties and looped
 ## Functions
 ### _void_ : Animation:Play()
 ### _void_ : Animation:Pause()
-### _void_ : Animation:Pause()
+### _void_ : Animation:Cancel()
 ### _void_ : Animation:ResetProperties()
 # Property
 ## Constructors
